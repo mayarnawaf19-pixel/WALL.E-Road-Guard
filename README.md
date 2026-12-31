@@ -16,7 +16,7 @@ See [TEAM_CONTRIBUTIONS.md](docs/TEAM_CONTRIBUTIONS.md) for the detailed divisio
 
 ## Repository status
 
-This source release includes the Webots simulation, dashboards, real-road dataset preparation source, baseline YOLO configuration and original baseline training/evaluation charts. The RL source, training, evaluation, inference bridge and tests are included in `mays/RoadGuard/`. The team-provided simulation checkpoint, selected real-road checkpoint, and exported DQN weights are included under `simulation/controllers/my_controller/`. Original simulation training metrics and plots are in `simulation/sim_runs/sim/`. Datasets, duplicate checkpoint copies and private handover documents remain outside Git. The other historical YOLO run logs were not accessible in the linked Drive folder; their documented summary is included separately. Original files remain unchanged.
+This source release includes the Webots simulation, dashboards, real-road dataset preparation source, baseline YOLO configuration and original baseline training/evaluation charts. The RL source, training, evaluation, inference bridge and tests are included in `reinforcement_learning/`. The team-provided simulation checkpoint, selected real-road checkpoint, and exported DQN weights are included under `simulation/controllers/my_controller/`. Original simulation training metrics and plots are in `simulation/sim_runs/sim/`. Datasets, duplicate checkpoint copies and private handover documents remain outside Git. The other historical YOLO run logs were not accessible in the linked Drive folder; their documented summary is included separately. Original files remain unchanged.
 
 ## System architecture
 
@@ -37,7 +37,7 @@ This source release includes the Webots simulation, dashboards, real-road datase
 - `vision/` — original dataset preparation code, dataset YAMLs, baseline CSV and charts, and training setup.
 - `vision/README.md` — reproduction steps and working directory requirements.
 - `vision/results/EXPERIMENTS.md` — five historical training trials and test results.
-- `mays/RoadGuard/` — original reinforcement-learning environment, DQN training, evaluation, bridge, tests and deployment source.
+- `reinforcement_learning/` — original reinforcement-learning environment, DQN training, evaluation, bridge, tests and deployment source.
 - `docs/AUDIT.md` — verification and outstanding checks.
 - `docs/VISION_AUDIT.md` — Drive inventory, sample validation and model identity verification.
 

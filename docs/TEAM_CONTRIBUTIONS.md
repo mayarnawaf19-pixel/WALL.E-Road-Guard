@@ -30,7 +30,7 @@ This project was completed by three team members with complementary responsibili
 - Exported the trained policy to portable inference weights and provided the Python/C++ inference implementation, reference observations, bridge and deployment-related files.
 - Provided the handover and interface documentation for integration with the simulation.
 
-**Evidence and deliverables:** the supplied `mays/RoadGuard/` handover package, DQN inference adapter and exported weights. The local reference inference test returned PASS 25 and the bridge unit tests returned OK (2 tests). Those checks are not a full hardware or live simulation test. The original RL source, tests, deployment code, metrics and plots are available in [mays/RoadGuard](../mays/RoadGuard/README.md). Private handover documents and other checkpoints remain outside the public repository. The exact exported controller policy is included at `simulation/controllers/my_controller/model_weights.h`.
+**Evidence and deliverables:** the supplied `reinforcement_learning/` handover package, DQN inference adapter and exported weights. The local reference inference test returned PASS 25 and the bridge unit tests returned OK (2 tests). Those checks are not a full hardware or live simulation test. The original RL source, tests, deployment code, metrics and plots are available in [reinforcement_learning](../reinforcement_learning/README.md). Private handover documents and other checkpoints remain outside the public repository. The exact exported controller policy is included at `simulation/controllers/my_controller/model_weights.h`.
 
 ## Rama Hassouni — Webots simulation and simulation-specific YOLO
 
