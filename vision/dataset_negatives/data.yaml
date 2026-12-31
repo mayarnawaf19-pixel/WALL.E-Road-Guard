@@ -1,0 +1,8 @@
+path: /content/drive/MyDrive/WALLE_Project/mayar_ai/WALLE_YOLO_V3
+train: images/train
+val: images/val
+test: images/test
+nc: 2
+names:
+  0: pothole
+  1: manhole

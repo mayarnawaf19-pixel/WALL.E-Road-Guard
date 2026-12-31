@@ -4,7 +4,7 @@ A university robotics and deep-learning prototype for detecting road potholes an
 
 ## Repository status
 
-This is an initial source release of the Webots simulation and dashboard. The separate real-road YOLO training workspace and reinforcement-learning handover are not yet included in this public release. Model checkpoints and generated datasets are kept outside Git until their redistribution is reviewed. The original project archives remain unchanged.
+This source release includes the Webots simulation, dashboards, real-road dataset preparation source, baseline YOLO configuration and original baseline training/evaluation charts. The separate reinforcement-learning training handover, model checkpoints, and generated datasets remain outside Git pending redistribution review. The other historical YOLO run logs were not accessible in the linked Drive folder; their documented summary is included separately. Original files remain unchanged.
 
 ## System architecture
 
@@ -21,7 +21,11 @@ This is an initial source release of the Webots simulation and dashboard. The se
 - `simulation/WALLE_Dashboard/` — browser dashboard (including demo mode).
 - `simulation/dashboard.py` — optional Streamlit dashboard.
 - `simulation/README.md` — setup and limitations.
-- `docs/AUDIT.md` — initial verification and outstanding checks.
+- `vision/` — original dataset preparation code, dataset YAMLs, baseline CSV and charts, and training setup.
+- `vision/README.md` — reproduction steps and working directory requirements.
+- `vision/results/EXPERIMENTS.md` — five historical training trials and test results.
+- `docs/AUDIT.md` — verification and outstanding checks.
+- `docs/VISION_AUDIT.md` — Drive inventory, sample validation and model identity verification.
 
 ## Real-road detector
 

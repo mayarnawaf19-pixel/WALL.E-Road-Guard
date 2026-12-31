@@ -1,6 +1,6 @@
 # Initial project audit
 
-Two supplied archives were examined: the Webots/dashboard project and the reinforcement-learning handover. The real-road training source folder was not accessible at the time of review. The public release contains the simulation source only pending further review.
+Two supplied archives were examined: the Webots/dashboard project and the reinforcement-learning handover. The real-road training source folder was subsequently accessed through Google Drive; see [VISION_AUDIT.md](VISION_AUDIT.md) for the second-stage audit. The public release includes both simulation and vision sources, while the private RL training handover remains separately held.
 
 ## Checks performed
 
