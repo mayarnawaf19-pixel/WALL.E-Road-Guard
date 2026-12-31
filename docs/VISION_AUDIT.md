@@ -27,3 +27,7 @@
 - Full original road dataset pixel/annotation validation, near-duplicate checks, scene-group splits, and statistical comparison of all models were not rerun. Similar video frames may occur across splits.
 - No independent YOLO inference or Webots/ESP32 run was performed here.
 - Model weights, datasets, private RL handover documents and academic/private files are withheld from publication pending redistribution review. RL training, evaluation, bridge, deployment and test source files are included in the repository. No access permissions in Google Drive were changed.
+
+## Publication update — 31 December 2026
+
+The project owner subsequently requested publication of the selected real-road and simulation YOLO checkpoints and exported DQN policy. The three exact supplied files are now included in `simulation/controllers/my_controller/`. The original simulation CSV, settings and diagnostic SVGs are included separately. This does not alter the recorded historical real-road evaluation or imply independent runtime verification.

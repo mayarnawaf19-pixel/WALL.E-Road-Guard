@@ -14,3 +14,8 @@ simulation/data/
 simulation/sim_dataset/
 runs/
 *.cache
+
+# Approved project checkpoints and exported policy only.
+!/simulation/controllers/my_controller/best.pt
+!/simulation/controllers/my_controller/best_real.pt
+!/simulation/controllers/my_controller/model_weights.h

@@ -30,7 +30,7 @@ This project was completed by three team members with complementary responsibili
 - Exported the trained policy to portable inference weights and provided the Python/C++ inference implementation, reference observations, bridge and deployment-related files.
 - Provided the handover and interface documentation for integration with the simulation.
 
-**Evidence and deliverables:** the supplied `mays/RoadGuard/` handover package, DQN inference adapter and exported weights. The local reference inference test returned PASS 25 and the bridge unit tests returned OK (2 tests). Those checks are not a full hardware or live simulation test. The original RL source, tests, deployment code, metrics and plots are available in [mays/RoadGuard](../mays/RoadGuard/README.md). Private handover documents, trained checkpoints and generated weights remain outside the public repository.
+**Evidence and deliverables:** the supplied `mays/RoadGuard/` handover package, DQN inference adapter and exported weights. The local reference inference test returned PASS 25 and the bridge unit tests returned OK (2 tests). Those checks are not a full hardware or live simulation test. The original RL source, tests, deployment code, metrics and plots are available in [mays/RoadGuard](../mays/RoadGuard/README.md). Private handover documents and other checkpoints remain outside the public repository. The exact exported controller policy is included at `simulation/controllers/my_controller/model_weights.h`.
 
 ## Rama Hassouni — Webots simulation and simulation-specific YOLO
 
@@ -42,7 +42,7 @@ This project was completed by three team members with complementary responsibili
 - Adapted the simulation controller to use the simulation-domain YOLO checkpoint and the exported DQN inference policy.
 - Connected the simulation output, detection events and vehicle telemetry to the browser dashboard using a local WebSocket backend.
 
-**Evidence and deliverables:** `simulation/worlds/`, `simulation/controllers/`, simulation-specific training data and `best.pt`. Simulation checkpoint and real-road checkpoint are separate model files; no independent simulation-domain test metric was recovered during the audit.
+**Evidence and deliverables:** `simulation/worlds/`, `simulation/controllers/`, simulation-specific training data and `best.pt`. The separate, exact checkpoints are included in `simulation/controllers/my_controller/`. The supplied simulation validation run reported 98.2% mAP50 and 85.1% mAP50–95; no independent simulation-domain test metric was recovered. Original simulation run metrics and plots are in `simulation/sim_runs/sim/`.
 
 ## Shared system integration
 
@@ -54,6 +54,6 @@ This project was completed by three team members with complementary responsibili
 | Dashboard | Mayar | Frontend, detection events and telemetry display |
 | End-to-end integration | Team | Webots controller, exported DQN, detection model and WebSocket interface |
 
-The current Webots controller can use YOLO for detection and uses Webots recognition to form RL hazard observations. Therefore, the architecture is a hybrid simulation, and is not yet evidence of a fully YOLO-driven autonomous navigation system. The dashboard and local RL tests have been verified separately; complete live simulation and integrated inference have not yet been independently verified in the audit environment.
+The current Webots controller can use YOLO for detection and uses Webots recognition to form RL hazard observations. Therefore, the architecture is a hybrid simulation, and is not yet evidence of a fully YOLO-driven autonomous navigation system. The dashboard and local RL tests have been verified separately. A later student-provided screenshot shows Webots and the dashboard connected in LIVE MODE with a YOLO backend; this is project-team evidence, not an independently repeated integration test in the audit environment.
 
 No existing project files or folder paths were renamed or moved during documentation.

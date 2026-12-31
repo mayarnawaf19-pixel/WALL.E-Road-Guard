@@ -16,13 +16,13 @@ See [TEAM_CONTRIBUTIONS.md](docs/TEAM_CONTRIBUTIONS.md) for the detailed divisio
 
 ## Repository status
 
-This source release includes the Webots simulation, dashboards, real-road dataset preparation source, baseline YOLO configuration and original baseline training/evaluation charts. The RL source, training, evaluation, inference bridge and tests are included in `mays/RoadGuard/`. Private handover documents, trained checkpoints, generated weights, and datasets remain outside Git pending redistribution review. The other historical YOLO run logs were not accessible in the linked Drive folder; their documented summary is included separately. Original files remain unchanged.
+This source release includes the Webots simulation, dashboards, real-road dataset preparation source, baseline YOLO configuration and original baseline training/evaluation charts. The RL source, training, evaluation, inference bridge and tests are included in `mays/RoadGuard/`. The team-provided simulation checkpoint, selected real-road checkpoint, and exported DQN weights are included under `simulation/controllers/my_controller/`. Original simulation training metrics and plots are in `simulation/sim_runs/sim/`. Datasets, duplicate checkpoint copies and private handover documents remain outside Git. The other historical YOLO run logs were not accessible in the linked Drive folder; their documented summary is included separately. Original files remain unchanged.
 
 ## System architecture
 
 1. Webots provides the simulated robot, road, camera, GPS and inertial unit.
 2. The controller optionally uses a YOLO checkpoint for pothole/manhole detection and records detections and estimated positions. Without a YOLO checkpoint, it uses Webots recognition for detection.
-3. A DQN inference adapter uses separately supplied exported weights and a 20-value observation to select FORWARD, LEFT, RIGHT or SLOW. Its hazard observations currently come from Webots recognition, not directly from the YOLO boxes.
+3. A DQN inference adapter uses the included exported weights and a 20-value observation to select FORWARD, LEFT, RIGHT or SLOW. Its hazard observations currently come from Webots recognition, not directly from the YOLO boxes.
 4. An HTML/CSS/JavaScript dashboard receives frames and telemetry over a local WebSocket. A separate Streamlit dashboard reads the generated logs.
 
 ## Project layout
@@ -33,6 +33,7 @@ This source release includes the Webots simulation, dashboards, real-road datase
 - `simulation/WALLE_Dashboard/` — browser dashboard (including demo mode).
 - `simulation/dashboard.py` — optional Streamlit dashboard.
 - `simulation/README.md` — setup and limitations.
+- `simulation/sim_runs/sim/` — original simulation training CSV, configuration and diagnostic SVG plots.
 - `vision/` — original dataset preparation code, dataset YAMLs, baseline CSV and charts, and training setup.
 - `vision/README.md` — reproduction steps and working directory requirements.
 - `vision/results/EXPERIMENTS.md` — five historical training trials and test results.
@@ -43,5 +44,7 @@ This source release includes the Webots simulation, dashboards, real-road datase
 ## Real-road detector
 
 The project training report records a YOLO26n baseline tested on 132 images: precision 61.8%, recall 65.4%, mAP50 64.4%, mAP50–95 26.5%. Pothole AP50 was 48.7% and manhole AP50 was 80.1%. These are historical experimental results, not a new evaluation performed by this audit and not a measure of real-world driving safety.
+
+The simulation-specific YOLO26n was fine-tuned on 480 Webots images and validated on 120 images. It completed 50 epochs; best-checkpoint validation mAP50 was 98.2% and mAP50–95 was 85.1% (pothole AP50 97.5%). These are simulation-validation results, not an independent test or real-road score.
 
 The prototype is intended for research and simulation; it is not validated for autonomous operation on public roads.

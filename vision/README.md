@@ -4,7 +4,7 @@ This part detects two classes using YOLO26n: `0: pothole`, `1: manhole`. Crack a
 
 ## Source and datasets
 
-The project report records the original source as *Road Damage Dataset: Potholes, Cracks and Manholes*, Zenodo DOI [10.5281/zenodo.18528034](https://doi.org/10.5281/zenodo.18528034). Obtain the source and check its applicable redistribution terms before using it. Dataset images, labels, caches and checkpoints are not duplicated in this public repository. The original dataset had 2,009 images and matching annotation files.
+The project report records the original source as *Road Damage Dataset: Potholes, Cracks and Manholes*, Zenodo DOI [10.5281/zenodo.18528034](https://doi.org/10.5281/zenodo.18528034). Obtain the source and check its applicable redistribution terms before using it. Dataset images, labels and caches remain outside this repository. The selected real-road checkpoint is included at [`../simulation/controllers/my_controller/best_real.pt`](../simulation/controllers/my_controller/best_real.pt); it is distinct from the simulation-trained checkpoint. The original dataset had 2,009 images and matching annotation files.
 
 | Dataset | Train | Val | Test |
 |---|---:|---:|---:|
@@ -43,10 +43,10 @@ yolo detect train model=yolo26n.pt data=/path/to/WALLE_YOLO/data.yaml epochs=100
 
 Use a CUDA-enabled environment for `device=0`, or change the device for CPU. The original used a Tesla T4 GPU and an AdamW optimizer chosen by `optimizer=auto`. It stopped after 88 epochs; the best mAP50–95 row is epoch 68.
 
-Evaluate a locally obtained, authorized trained checkpoint:
+From the `vision/` directory, evaluate the included selected real-road checkpoint:
 
 ```sh
-yolo detect val model=/path/to/best.pt data=/path/to/WALLE_YOLO/data.yaml split=test imgsz=640 device=0 plots=True
+yolo detect val model=../simulation/controllers/my_controller/best_real.pt data=/path/to/WALLE_YOLO/data.yaml split=test imgsz=640 device=0 plots=True
 ```
 
 The baseline and its test charts are preserved under `results/`. The recovered `best.pt` from the baseline has the same SHA-256 as `best_real.pt` from the Webots archive. The simulator's separate `best.pt` is a different model.

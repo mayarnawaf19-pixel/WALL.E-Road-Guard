@@ -28,3 +28,7 @@ The simulation dataset contains 564 pothole and 528 manhole annotations in train
 - The dashboard WebSocket is intended for local use. No remote authentication or production security assessment was performed.
 - The real-road detector's historical results indicate weaker pothole detection than manhole detection. Evaluation on independent negative road scenes, lighting changes and new road locations is still needed.
 - No obvious credential patterns were found in scanned text source files. This is not a comprehensive security review.
+
+## Publication update — 31 December 2026
+
+The project owner requested publication of the three original controller model files. The released `best.pt`, `best_real.pt` and `model_weights.h` match the supplied archive byte for byte. The simulation run's original CSV, configuration and diagnostic plots are included in `simulation/sim_runs/sim/`; datasets, duplicate model files and private handover documents remain outside Git. No new Webots execution or YOLO evaluation was performed during this update.
