@@ -2,6 +2,18 @@
 
 A university robotics and deep-learning prototype for detecting road potholes and manholes, recording road hazards, and evaluating navigation decisions in simulation.
 
+## Project team and contributions
+
+The three-person project team divided the work into complementary technical workstreams.
+
+| Team member | Primary responsibility | Contributions |
+|---|---|---|
+| Mayar Bani Hamad (ميار بني حمد) | Computer vision and dashboard | Led the real-road YOLO pipeline end to end: data inspection, cleaning, label preparation, training, augmentation, negative samples, evaluation and model selection. Developed the HTML/CSS/JavaScript dashboard. |
+| Mais Hleil (ميس هليل) | Reinforcement learning | Led the complete RL workstream: environment, DQN policy, training, evaluation, model export and inference bridge. |
+| Rama Hassouni (راما حسوني) | Simulation and simulation-specific vision | Developed the Webots road/robot simulation and controllers; assisted with YOLO by collecting and labeling Webots camera frames and training a separate detector on simulation images, and integrated the simulation with the vision, RL and dashboard components. |
+
+See [TEAM_CONTRIBUTIONS.md](docs/TEAM_CONTRIBUTIONS.md) for the detailed division of work, deliverables and integration responsibilities.
+
 ## Repository status
 
 This source release includes the Webots simulation, dashboards, real-road dataset preparation source, baseline YOLO configuration and original baseline training/evaluation charts. The separate reinforcement-learning training handover, model checkpoints, and generated datasets remain outside Git pending redistribution review. The other historical YOLO run logs were not accessible in the linked Drive folder; their documented summary is included separately. Original files remain unchanged.
