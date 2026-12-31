@@ -7,8 +7,13 @@ This project was completed by three team members with complementary responsibili
 **Primary responsibility:** training and evaluating YOLO on real-road images, preparing the training data, and developing the browser dashboard.
 
 - Inspected the original road damage dataset and handled image/label matching, cleaning, bounding-box validation, removal of crack annotations, and remapping pothole/manhole classes.
-- Prepared the training, validation and test splits, configured the real-road YOLO detector, and trained and evaluated five historical experiments.
-- Investigated input image resolution and model size, expanded pothole examples using augmentation, and added negative samples to reduce false detections.
+- Prepared the training, validation and test splits, configured the real-road YOLO detector, and completed and evaluated **five separate real-road YOLO model training experiments**:
+  1. V1 — YOLO26n baseline at 640 pixels (`YOLO26n_Training-2`).
+  2. V2 — YOLO26n with 960-pixel input (`YOLO26n_V2_960`).
+  3. V3 — YOLO26s at 640 pixels (`YOLO26s_V3_640`).
+  4. V4 — pothole data augmentation (`YOLO26n_V4_Augmented`).
+  5. V5 — augmentation plus negative samples (`YOLO26n_V5_Negative_Samples`).
+- Compared the five training experiments to identify the most suitable real-road model. See [the experimental results](../vision/results/EXPERIMENTS.md).
 - Analyzed precision, recall, mAP50 and mAP50–95, and selected the baseline checkpoint for the real-road detector.
 - Developed the HTML/CSS/JavaScript dashboard, including overview, live detection view, detection history, analytics, simulation status and settings.
 - Documented the real-road experiments and organized the corresponding results and checkpoint artifacts.
