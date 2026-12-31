@@ -8,7 +8,7 @@ The three-person project team divided the work into complementary technical work
 
 | Team member | Primary responsibility | Contributions |
 |---|---|---|
-| Mayar Bani Hamad (ميار بني حمد) | Computer vision and dashboard | Led the real-road YOLO pipeline end to end: data inspection, cleaning, label preparation, training, augmentation, negative samples, evaluation and model selection. Developed the HTML/CSS/JavaScript dashboard. |
+| Mayar Bani Hamad (ميار بني حمد) | YOLO model training and dashboard development | Trained and evaluated the real-road YOLO models, including dataset preparation, augmentation and negative-sample experiments, and developed the HTML/CSS/JavaScript dashboard. |
 | Mais Hleil (ميس هليل) | Reinforcement learning | Led the complete RL workstream: environment, DQN policy, training, evaluation, model export and inference bridge. |
 | Rama Hassouni (راما حسوني) | Simulation and simulation-specific vision | Developed the Webots road/robot simulation and controllers; assisted with YOLO by collecting and labeling Webots camera frames and training a separate detector on simulation images, and integrated the simulation with the vision, RL and dashboard components. |
 

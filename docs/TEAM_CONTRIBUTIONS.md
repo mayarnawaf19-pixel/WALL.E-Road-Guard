@@ -2,9 +2,9 @@
 
 This project was completed by three team members with complementary responsibilities. The following division reflects the team’s stated contributions and the supplied project artifacts. Real-road images and images generated and captured inside Webots are distinct data domains.
 
-## Mayar Bani Hamad (ميار بني حمد) — Computer vision and dashboard
+## Mayar Bani Hamad (ميار بني حمد) — YOLO model training and dashboard development
 
-**Primary responsibility:** the complete real-road YOLO workstream and browser dashboard.
+**Primary responsibility:** training and evaluating YOLO on real-road images, preparing the training data, and developing the browser dashboard.
 
 - Inspected the original road damage dataset and handled image/label matching, cleaning, bounding-box validation, removal of crack annotations, and remapping pothole/manhole classes.
 - Prepared the training, validation and test splits, configured the real-road YOLO detector, and trained and evaluated five historical experiments.
@@ -43,7 +43,7 @@ This project was completed by three team members with complementary responsibili
 
 | Component | Lead contribution | Interface |
 |---|---|---|
-| Real-road detection | Mayar | Real-road YOLO checkpoint, pothole/manhole classes |
+| Real-road YOLO model training | Mayar | Real-road YOLO checkpoint, pothole/manhole classes |
 | Decision-making | Mais | DQN policy, 20-value observation and four possible actions |
 | Simulation and simulated vision | Rama | Webots camera/sensor observations, simulation-domain checkpoint and controller |
 | Dashboard | Mayar | Frontend, detection events and telemetry display |
