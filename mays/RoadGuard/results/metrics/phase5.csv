@@ -1,0 +1,7 @@
+scenario,agent,trips,mean_return,finish,pothole,obstacle,off_road,timeout,collision_pct,pothole_avoid_pct,obstacle_avoid_pct
+standard,random,1000,-82.995,0,169,139,692,0,30.8,49.7,53.51
+standard,untrained,1000,-46.132,63,290,303,344,0,59.3,70.65,72.05
+standard,trained,1000,128.089,945,0,55,0,0,5.5,100.0,97.78
+varied,random,1000,-81.189,1,218,192,589,0,41.0,42.02,44.19
+varied,untrained,1000,-43.191,78,299,318,305,0,61.7,71.19,71.68
+varied,trained,1000,126.816,937,10,53,0,0,6.3,99.6,97.85

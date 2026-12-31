@@ -1,0 +1,5 @@
+scenario,agent,trips,mean_return,finish,pothole,obstacle,off_road,timeout,collision_pct,pothole_avoid_pct,obstacle_avoid_pct
+standard,phase4,1000,126.728,937,0,63,0,0,6.3,100.0,97.58
+standard,refined,1000,19.692,304,339,357,0,0,69.6,81.34,81.84
+varied,phase4,1000,125.979,933,8,59,0,0,6.7,99.66,97.72
+varied,refined,1000,22.158,321,329,350,0,0,67.9,82.06,82.42

@@ -1,0 +1,8 @@
+models/
+deployment/esp32/model_weights.h
+*.zip
+__pycache__/
+.venv/
+*.pyc
+.env
+

@@ -26,4 +26,4 @@
 - The original source uses a Windows absolute output path; dataset YAMLs use a Colab Drive path. Instructions describe the required edits.
 - Full original road dataset pixel/annotation validation, near-duplicate checks, scene-group splits, and statistical comparison of all models were not rerun. Similar video frames may occur across splits.
 - No independent YOLO inference or Webots/ESP32 run was performed here.
-- Model, dataset, private team RL handover and academic/private files are withheld from publication pending redistribution review. No access permissions in Google Drive were changed.
+- Model weights, datasets, private RL handover documents and academic/private files are withheld from publication pending redistribution review. RL training, evaluation, bridge, deployment and test source files are included in the repository. No access permissions in Google Drive were changed.

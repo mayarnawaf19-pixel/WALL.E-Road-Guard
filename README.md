@@ -8,15 +8,15 @@ The three-person project team divided the work into complementary technical work
 
 | Team member | Primary responsibility | Contributions |
 |---|---|---|
-| Mayar Bani Hamad (ميار بني حمد) | YOLO model training and dashboard development | Completed and evaluated **five separate YOLO training experiments on real-road images** (baseline YOLO26n, 960-pixel input, YOLO26s, pothole augmentation, and negative samples), prepared the datasets, selected the best real-road checkpoint, and developed the HTML/CSS/JavaScript dashboard. |
-| Mais Hleil (ميس هليل) | Reinforcement learning | Led the complete RL workstream: environment, DQN policy, training, evaluation, model export and inference bridge. |
-| Rama Hassouni (راما حسوني) | Simulation and simulation-specific vision | Developed the Webots road/robot simulation and controllers; assisted with YOLO by collecting and labeling Webots camera frames and training a separate detector on simulation images, and integrated the simulation with the vision, RL and dashboard components. |
+| Mayar Bani Hamad | YOLO model training and dashboard development | Completed and evaluated **five separate YOLO training experiments on real-road images** (baseline YOLO26n, 960-pixel input, YOLO26s, pothole augmentation, and negative samples), prepared the datasets, selected the best real-road checkpoint, and developed the HTML/CSS/JavaScript dashboard. |
+| Mais Hleil | Reinforcement learning | Led the complete RL workstream: environment, DQN policy, training, evaluation, model export and inference bridge. |
+| Rama Hassouni | Simulation and simulation-specific vision | Developed the Webots road/robot simulation and controllers; assisted with YOLO by collecting and labeling Webots camera frames and training a separate detector on simulation images, and integrated the simulation with the vision, RL and dashboard components. |
 
 See [TEAM_CONTRIBUTIONS.md](docs/TEAM_CONTRIBUTIONS.md) for the detailed division of work, deliverables and integration responsibilities.
 
 ## Repository status
 
-This source release includes the Webots simulation, dashboards, real-road dataset preparation source, baseline YOLO configuration and original baseline training/evaluation charts. The separate reinforcement-learning training handover, model checkpoints, and generated datasets remain outside Git pending redistribution review. The other historical YOLO run logs were not accessible in the linked Drive folder; their documented summary is included separately. Original files remain unchanged.
+This source release includes the Webots simulation, dashboards, real-road dataset preparation source, baseline YOLO configuration and original baseline training/evaluation charts. The RL source, training, evaluation, inference bridge and tests are included in `mays/RoadGuard/`. Private handover documents, trained checkpoints, generated weights, and datasets remain outside Git pending redistribution review. The other historical YOLO run logs were not accessible in the linked Drive folder; their documented summary is included separately. Original files remain unchanged.
 
 ## System architecture
 
@@ -36,6 +36,7 @@ This source release includes the Webots simulation, dashboards, real-road datase
 - `vision/` — original dataset preparation code, dataset YAMLs, baseline CSV and charts, and training setup.
 - `vision/README.md` — reproduction steps and working directory requirements.
 - `vision/results/EXPERIMENTS.md` — five historical training trials and test results.
+- `mays/RoadGuard/` — original reinforcement-learning environment, DQN training, evaluation, bridge, tests and deployment source.
 - `docs/AUDIT.md` — verification and outstanding checks.
 - `docs/VISION_AUDIT.md` — Drive inventory, sample validation and model identity verification.
 

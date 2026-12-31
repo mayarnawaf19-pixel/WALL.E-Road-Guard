@@ -2,7 +2,7 @@
 
 This project was completed by three team members with complementary responsibilities. The following division reflects the team’s stated contributions and the supplied project artifacts. Real-road images and images generated and captured inside Webots are distinct data domains.
 
-## Mayar Bani Hamad (ميار بني حمد) — YOLO model training and dashboard development
+## Mayar Bani Hamad — YOLO model training and dashboard development
 
 **Primary responsibility:** training and evaluating YOLO on real-road images, preparing the training data, and developing the browser dashboard.
 
@@ -20,7 +20,7 @@ This project was completed by three team members with complementary responsibili
 
 **Evidence and deliverables:** `vision/`, `vision/results/EXPERIMENTS.md`, real-road dataset versions and the original dashboard files. The selected real-road detector's checkpoint matches the `best_real.pt` provided in the simulation package. Its recorded held-out test mAP50 was 64.4%.
 
-## Mais Hleil (ميس هليل) — Reinforcement learning
+## Mais Hleil — Reinforcement learning
 
 **Primary responsibility:** the complete RL decision-making workstream.
 
@@ -30,9 +30,9 @@ This project was completed by three team members with complementary responsibili
 - Exported the trained policy to portable inference weights and provided the Python/C++ inference implementation, reference observations, bridge and deployment-related files.
 - Provided the handover and interface documentation for integration with the simulation.
 
-**Evidence and deliverables:** the supplied `mays/RoadGuard/` handover package, DQN inference adapter and exported weights. The local reference inference test returned PASS 25 and the bridge unit tests returned OK (2 tests). Those checks are not a full hardware or live simulation test. The separate RL training handover is held outside the public source release pending permission.
+**Evidence and deliverables:** the supplied `mays/RoadGuard/` handover package, DQN inference adapter and exported weights. The local reference inference test returned PASS 25 and the bridge unit tests returned OK (2 tests). Those checks are not a full hardware or live simulation test. The original RL source, tests, deployment code, metrics and plots are available in [mays/RoadGuard](../mays/RoadGuard/README.md). Private handover documents, trained checkpoints and generated weights remain outside the public repository.
 
-## Rama Hassouni (راما حسوني) — Webots simulation and simulation-specific YOLO
+## Rama Hassouni — Webots simulation and simulation-specific YOLO
 
 **Primary responsibility:** the robot simulation and complementary vision adaptation for the simulated domain.
 

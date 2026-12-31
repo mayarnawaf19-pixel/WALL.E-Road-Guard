@@ -1,0 +1,8 @@
+{
+  "units": "simulation",
+  "vehicle": {"x": 1, "speed": 1, "target_lane": 1, "y": 0, "step": 0},
+  "detections": [
+    {"type": "pothole", "lane": 1, "distance": 6, "width": 0.8, "length": 0.8, "severity": 0.5, "confidence": 0.94},
+    {"type": "obstacle", "lane": 2, "distance": 9, "width": 0.6, "length": 0.5, "severity": 1, "confidence": 0.98}
+  ]
+}
