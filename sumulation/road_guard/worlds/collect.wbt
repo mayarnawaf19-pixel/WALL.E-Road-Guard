@@ -1,0 +1,1204 @@
+#VRML_SIM R2027a utf8
+
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2027a/projects/objects/backgrounds/protos/TexturedBackground.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2027a/projects/objects/backgrounds/protos/TexturedBackgroundLight.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2027a/projects/objects/floors/protos/Floor.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2027a/projects/objects/road/protos/StraightRoadSegment.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2027a/projects/objects/buildings/protos/SimpleBuilding.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2027a/projects/robots/adept/pioneer3/protos/Pioneer3at.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2027a/projects/objects/trees/protos/Cypress.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2027a/projects/appearances/protos/Pavement.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2027a/projects/appearances/protos/SandyGround.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2027a/projects/vehicles/protos/toyota/ToyotaPriusSimple.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2027a/projects/vehicles/protos/citroen/CitroenCZeroSimple.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2027a/projects/objects/road/protos/RoadLine.proto"
+
+WorldInfo {
+  basicTimeStep 16
+}
+Viewpoint {
+  orientation 0.019729154450397392 0.9863261913159391 -0.163619695601922 0.24329470280470344
+  position -40.41541960401494 0.3172201197576609 -7.353563976762116
+  follow "Pioneer 3-AT"
+}
+TexturedBackground {
+  texture "noon_sunny_empty"
+}
+TexturedBackgroundLight {
+  texture "noon_sunny_empty"
+}
+Floor {
+  size 110 44
+  appearance SandyGround {
+    textureTransform TextureTransform {
+      scale 40 16
+    }
+  }
+}
+StraightRoadSegment {
+  translation -43 0 0.01
+  width 6
+  numberOfLanes 3
+  lines [
+    RoadLine {
+    }
+    RoadLine {
+    }
+  ]
+  length 88
+}
+Pioneer3at {
+  hidden position_0_0 2.0376377839173343e-15
+  hidden position_0_1 1.1236443481939383e-15
+  hidden position_0_2 9.76551492381823e-16
+  hidden position_0_3 2.027188403387684e-15
+  hidden linearVelocity_0 -1.6602619886535443e-14 -7.146535067777978e-16 -5.167583532800728e-16
+  hidden angularVelocity_0 -7.104118139386286e-16 2.826948155584064e-16 -3.471120631449348e-15
+  hidden rotation_4 0.5773516023848159 -0.5773476023875742 -0.5773516027872487 2.0944049995975664
+  hidden linearVelocity_4 1.678906160129316e-14 7.19076426866012e-15 1.3794743040921092e-16
+  hidden angularVelocity_4 1.281180744061814e-15 -1.3431338634868738e-15 -3.559789283880298e-15
+  hidden linearVelocity_5 -1.68286667500333e-14 2.66489079308706e-15 1.3381702719834247e-16
+  hidden angularVelocity_5 -4.6343985321048e-16 6.813549926969082e-16 -2.5916765711683387e-15
+  hidden rotation_6 0.5773516026363074 -0.5773476026390615 -0.5773516022842716 2.094405000352031
+  hidden linearVelocity_6 -2.3800219374686468e-14 -7.685456636988387e-15 1.8977735004127743e-17
+  hidden angularVelocity_6 -1.2050506677108187e-15 1.851878505855501e-16 -3.8944455997530455e-15
+  hidden linearVelocity_7 2.385305221064256e-14 -2.1160820904575274e-15 -2.76094991161826e-16
+  hidden angularVelocity_7 -7.881854097981395e-16 1.4261117492409753e-16 -4.758814770448771e-15
+  translation -4.554560643029055 2.0995557920833883 -0.0011944655696099482
+  rotation -2.9688529807856926e-05 0.0007412919721403064 0.9999997248023639 0.033033846915585814
+  controller "collect"
+  supervisor TRUE
+  extensionSlot [
+    Camera {
+      translation 0.25 0 0.8
+      rotation 0 1 0 0.4
+      fieldOfView 1.2
+      width 640
+      height 480
+      recognition Recognition {
+        maxRange 30
+        occlusion 0
+      }
+    }
+    GPS {
+    }
+    InertialUnit {
+    }
+  ]
+}
+Solid {
+  translation -28 0 0.45
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.95 0.45 0.05
+        roughness 0.8
+        metalness 0
+      }
+      geometry Box {
+        size 1 1.2 0.9
+      }
+    }
+  ]
+  name "obstacle1"
+  model "obstacle"
+  boundingObject Box {
+    size 1 1.2 0.9
+  }
+  recognitionColors [
+    0 0 1
+  ]
+}
+Solid {
+  translation -12 0 0.02
+  rotation 0 0 1 -1.5708
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColorMap ImageTexture {
+          url [
+            "../textures/pothole.jpg"
+          ]
+        }
+        roughness 1
+        metalness 0
+      }
+      geometry Plane {
+        size 1.4 1.4
+      }
+    }
+  ]
+  name "pothole1"
+  model "pothole"
+  boundingObject Box {
+    size 1.4 1.4 0.002
+  }
+  recognitionColors [
+    1 0 0
+  ]
+}
+Solid {
+  translation 4 2 0.02
+  rotation 0 0 1 -1.5708
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColorMap ImageTexture {
+          url [
+            "../textures/pothole.jpg"
+          ]
+        }
+        roughness 1
+        metalness 0
+      }
+      geometry Plane {
+        size 1.4 1.4
+      }
+    }
+  ]
+  name "pothole2"
+  model "pothole"
+  boundingObject Box {
+    size 1.4 1.4 0.002
+  }
+  recognitionColors [
+    1 0 0
+  ]
+}
+Solid {
+  translation 20 0 0.45
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.95 0.45 0.05
+        roughness 0.8
+        metalness 0
+      }
+      geometry Box {
+        size 1 1.2 0.9
+      }
+    }
+  ]
+  name "obstacle2"
+  model "obstacle"
+  boundingObject Box {
+    size 1 1.2 0.9
+  }
+  recognitionColors [
+    0 0 1
+  ]
+}
+Solid {
+  translation 36 -2 0.02
+  rotation 0 0 1 -1.5708
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColorMap ImageTexture {
+          url [
+            "../textures/pothole.jpg"
+          ]
+        }
+        roughness 1
+        metalness 0
+      }
+      geometry Plane {
+        size 1.4 1.4
+      }
+    }
+  ]
+  name "pothole3"
+  model "pothole"
+  boundingObject Box {
+    size 1.4 1.4 0.002
+  }
+  recognitionColors [
+    1 0 0
+  ]
+}
+Solid {
+  translation -34 0 0.02
+  rotation 0 0 1 -1.5708
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColorMap ImageTexture {
+          url [
+            "../textures/manhole.jpg"
+          ]
+        }
+        roughness 1
+        metalness 0
+      }
+      geometry Plane {
+      }
+    }
+  ]
+  name "manhole1"
+  model "manhole"
+  boundingObject Box {
+    size 1 1 0.002
+  }
+  recognitionColors [
+    1 0 0
+  ]
+}
+Solid {
+  translation -4 0 0.02
+  rotation 0 0 1 -1.5708
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColorMap ImageTexture {
+          url [
+            "../textures/manhole.jpg"
+          ]
+        }
+        roughness 1
+        metalness 0
+      }
+      geometry Plane {
+      }
+    }
+  ]
+  name "manhole2"
+  model "manhole"
+  boundingObject Box {
+    size 1 1 0.002
+  }
+  recognitionColors [
+    1 0 0
+  ]
+}
+Solid {
+  translation 12 0 0.02
+  rotation 0 0 1 -1.5708
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColorMap ImageTexture {
+          url [
+            "../textures/manhole.jpg"
+          ]
+        }
+        roughness 1
+        metalness 0
+      }
+      geometry Plane {
+      }
+    }
+  ]
+  name "manhole3"
+  model "manhole"
+  boundingObject Box {
+    size 1 1 0.002
+  }
+  recognitionColors [
+    1 0 0
+  ]
+}
+Solid {
+  translation 0 4.1 0.06
+  children [
+    Shape {
+      appearance Pavement {
+        textureTransform TextureTransform {
+          scale 66 2
+        }
+      }
+      geometry Box {
+        size 88 2 0.12
+      }
+    }
+  ]
+  name "sidewalk0"
+}
+Solid {
+  translation 0 3.05 0.09
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColorMap ImageTexture {
+          url [
+            "../textures/curb.jpg"
+          ]
+        }
+        roughness 1
+        metalness 0
+        textureTransform TextureTransform {
+          scale 88 1
+        }
+      }
+      geometry Box {
+        size 88 0.15 0.18
+      }
+    }
+  ]
+  name "curb0"
+}
+Solid {
+  translation 0 6 0.5
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColorMap ImageTexture {
+          url [
+            "../textures/stone.jpg"
+          ]
+        }
+        roughness 1
+        metalness 0
+        textureTransform TextureTransform {
+          scale 26 0.5
+        }
+      }
+      geometry Box {
+        size 88 0.3 1
+      }
+    }
+  ]
+  name "wall0"
+}
+Solid {
+  translation 0 -4.1 0.06
+  children [
+    Shape {
+      appearance Pavement {
+        textureTransform TextureTransform {
+          scale 66 2
+        }
+      }
+      geometry Box {
+        size 88 2 0.12
+      }
+    }
+  ]
+  name "sidewalk1"
+}
+Solid {
+  translation 0 -3.05 0.09
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColorMap ImageTexture {
+          url [
+            "../textures/curb.jpg"
+          ]
+        }
+        roughness 1
+        metalness 0
+        textureTransform TextureTransform {
+          scale 88 1
+        }
+      }
+      geometry Box {
+        size 88 0.15 0.18
+      }
+    }
+  ]
+  name "curb1"
+}
+Solid {
+  translation 0 -6 0.5
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColorMap ImageTexture {
+          url [
+            "../textures/stone.jpg"
+          ]
+        }
+        roughness 1
+        metalness 0
+        textureTransform TextureTransform {
+          scale 26 0.5
+        }
+      }
+      geometry Box {
+        size 88 0.3 1
+      }
+    }
+  ]
+  name "wall1"
+}
+Solid {
+  translation -14 3.4 2
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.6 0.6 0.6
+        roughness 1
+        metalness 0
+      }
+      geometry Box {
+        size 0.1 0.1 4
+      }
+    }
+  ]
+  name "pole0"
+}
+Solid {
+  translation -40 3.4 2
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.6 0.6 0.6
+        roughness 1
+        metalness 0
+      }
+      geometry Box {
+        size 0.1 0.1 4
+      }
+    }
+  ]
+  name "pole0b"
+}
+Solid {
+  translation 14 3.4 2
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.6 0.6 0.6
+        roughness 1
+        metalness 0
+      }
+      geometry Box {
+        size 0.1 0.1 4
+      }
+    }
+  ]
+  name "pole0c"
+}
+Solid {
+  translation -14 3.1 4
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.9 0.9 0.8
+        roughness 1
+        metalness 0
+      }
+      geometry Box {
+        size 0.25 0.7 0.12
+      }
+    }
+  ]
+  name "lamp0"
+}
+Solid {
+  translation -40 3.1 4
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.9 0.9 0.8
+        roughness 1
+        metalness 0
+      }
+      geometry Box {
+        size 0.25 0.7 0.12
+      }
+    }
+  ]
+  name "lamp0b"
+}
+Solid {
+  translation 14 3.1 4
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.9 0.9 0.8
+        roughness 1
+        metalness 0
+      }
+      geometry Box {
+        size 0.25 0.7 0.12
+      }
+    }
+  ]
+  name "lamp0c"
+}
+Solid {
+  translation -2 3.4 2
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.6 0.6 0.6
+        roughness 1
+        metalness 0
+      }
+      geometry Box {
+        size 0.1 0.1 4
+      }
+    }
+  ]
+  name "pole1"
+}
+Solid {
+  translation -28 3.4 2
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.6 0.6 0.6
+        roughness 1
+        metalness 0
+      }
+      geometry Box {
+        size 0.1 0.1 4
+      }
+    }
+  ]
+  name "pole1b"
+}
+Solid {
+  translation 26 3.4 2
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.6 0.6 0.6
+        roughness 1
+        metalness 0
+      }
+      geometry Box {
+        size 0.1 0.1 4
+      }
+    }
+  ]
+  name "pole1c"
+}
+Solid {
+  translation -2 3.1 4
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.9 0.9 0.8
+        roughness 1
+        metalness 0
+      }
+      geometry Box {
+        size 0.25 0.7 0.12
+      }
+    }
+  ]
+  name "lamp1"
+}
+Solid {
+  translation -28 3.1 4
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.9 0.9 0.8
+        roughness 1
+        metalness 0
+      }
+      geometry Box {
+        size 0.25 0.7 0.12
+      }
+    }
+  ]
+  name "lamp1b"
+}
+Solid {
+  translation 26 3.1 4
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.9 0.9 0.8
+        roughness 1
+        metalness 0
+      }
+      geometry Box {
+        size 0.25 0.7 0.12
+      }
+    }
+  ]
+  name "lamp1c"
+}
+Solid {
+  translation 10 3.4 2
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.6 0.6 0.6
+        roughness 1
+        metalness 0
+      }
+      geometry Box {
+        size 0.1 0.1 4
+      }
+    }
+  ]
+  name "pole2"
+}
+Solid {
+  translation -16 3.4 2
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.6 0.6 0.6
+        roughness 1
+        metalness 0
+      }
+      geometry Box {
+        size 0.1 0.1 4
+      }
+    }
+  ]
+  name "pole2b"
+}
+Solid {
+  translation 38 3.4 2
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.6 0.6 0.6
+        roughness 1
+        metalness 0
+      }
+      geometry Box {
+        size 0.1 0.1 4
+      }
+    }
+  ]
+  name "pole2c"
+}
+Solid {
+  translation 10 3.1 4
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.9 0.9 0.8
+        roughness 1
+        metalness 0
+      }
+      geometry Box {
+        size 0.25 0.7 0.12
+      }
+    }
+  ]
+  name "lamp2"
+}
+Solid {
+  translation -16 3.1 4
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.9 0.9 0.8
+        roughness 1
+        metalness 0
+      }
+      geometry Box {
+        size 0.25 0.7 0.12
+      }
+    }
+  ]
+  name "lamp2b"
+}
+Solid {
+  translation 38 3.1 4
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.9 0.9 0.8
+        roughness 1
+        metalness 0
+      }
+      geometry Box {
+        size 0.25 0.7 0.12
+      }
+    }
+  ]
+  name "lamp2c"
+}
+Solid {
+  translation -9 -3.6 2.5
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.6 0.6 0.6
+        roughness 1
+        metalness 0
+      }
+      geometry Box {
+        size 0.08 0.08 5
+      }
+    }
+  ]
+  name "flagpole"
+}
+Solid {
+  translation -9 -4.35 4.5
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColorMap ImageTexture {
+          url [
+            "../textures/flag.jpg"
+          ]
+        }
+        roughness 1
+        metalness 0
+      }
+      geometry Box {
+        size 0.02 1.4 0.8
+      }
+    }
+  ]
+  name "flag"
+}
+SimpleBuilding {
+  translation -40 10.8 0
+  name "building0_0"
+  floorNumber 4
+  corners [
+    2.6 -2.2
+    2.6 2.2
+    -2.6 2.2
+    -2.6 -2.2
+  ]
+  wallType "old house"
+}
+SimpleBuilding {
+  translation -34 10.3 0
+  name "building0_1"
+  corners [
+    2.6 -2.2
+    2.6 2.2
+    -2.6 2.2
+    -2.6 -2.2
+  ]
+  wallType "old house"
+}
+SimpleBuilding {
+  translation -28 10.7 0
+  name "building0_2"
+  floorNumber 4
+  corners [
+    2.6 -2.2
+    2.6 2.2
+    -2.6 2.2
+    -2.6 -2.2
+  ]
+  wallType "stone brick"
+}
+SimpleBuilding {
+  translation -22 9.6 0
+  name "building0_3"
+  corners [
+    2.6 -2.2
+    2.6 2.2
+    -2.6 2.2
+    -2.6 -2.2
+  ]
+  wallType "stone brick"
+}
+SimpleBuilding {
+  translation -16 9.6 0
+  name "building0_4"
+  floorNumber 2
+  corners [
+    2.6 -2.2
+    2.6 2.2
+    -2.6 2.2
+    -2.6 -2.2
+  ]
+  wallType "stone brick"
+}
+SimpleBuilding {
+  translation -10 10.9 0
+  name "building0_5"
+  corners [
+    2.6 -2.2
+    2.6 2.2
+    -2.6 2.2
+    -2.6 -2.2
+  ]
+  wallType "old house"
+}
+SimpleBuilding {
+  translation -4 10.7 0
+  name "building0_6"
+  floorNumber 2
+  corners [
+    2.6 -2.2
+    2.6 2.2
+    -2.6 2.2
+    -2.6 -2.2
+  ]
+  wallType "stone brick"
+}
+SimpleBuilding {
+  translation 2 9.6 0
+  name "building0_7"
+  corners [
+    2.6 -2.2
+    2.6 2.2
+    -2.6 2.2
+    -2.6 -2.2
+  ]
+  wallType "stone brick"
+}
+SimpleBuilding {
+  translation 8 10.7 0
+  name "building0_8"
+  corners [
+    2.6 -2.2
+    2.6 2.2
+    -2.6 2.2
+    -2.6 -2.2
+  ]
+  wallType "stone brick"
+}
+SimpleBuilding {
+  translation 14 10.4 0
+  name "building0_9"
+  corners [
+    2.6 -2.2
+    2.6 2.2
+    -2.6 2.2
+    -2.6 -2.2
+  ]
+  wallType "old house"
+}
+SimpleBuilding {
+  translation 20 10.5 0
+  name "building0_10"
+  floorNumber 4
+  corners [
+    2.6 -2.2
+    2.6 2.2
+    -2.6 2.2
+    -2.6 -2.2
+  ]
+  wallType "stone brick"
+}
+SimpleBuilding {
+  translation 26 10.5 0
+  name "building0_11"
+  floorNumber 4
+  corners [
+    2.6 -2.2
+    2.6 2.2
+    -2.6 2.2
+    -2.6 -2.2
+  ]
+  wallType "stone brick"
+}
+SimpleBuilding {
+  translation 32 10.1 0
+  name "building0_12"
+  floorNumber 2
+  corners [
+    2.6 -2.2
+    2.6 2.2
+    -2.6 2.2
+    -2.6 -2.2
+  ]
+  wallType "stone wall"
+}
+SimpleBuilding {
+  translation 38 10 0
+  name "building0_13"
+  corners [
+    2.6 -2.2
+    2.6 2.2
+    -2.6 2.2
+    -2.6 -2.2
+  ]
+  wallType "stone wall"
+}
+SimpleBuilding {
+  translation -40 -9.5 0
+  name "building1_0"
+  floorNumber 2
+  corners [
+    2.6 -2.2
+    2.6 2.2
+    -2.6 2.2
+    -2.6 -2.2
+  ]
+  wallType "stone wall"
+}
+SimpleBuilding {
+  translation -34 -9.7 0
+  name "building1_1"
+  corners [
+    2.6 -2.2
+    2.6 2.2
+    -2.6 2.2
+    -2.6 -2.2
+  ]
+  wallType "old house"
+}
+SimpleBuilding {
+  translation -28 -9.6 0
+  name "building1_2"
+  floorNumber 2
+  corners [
+    2.6 -2.2
+    2.6 2.2
+    -2.6 2.2
+    -2.6 -2.2
+  ]
+  wallType "old house"
+}
+SimpleBuilding {
+  translation -22 -9.8 0
+  name "building1_3"
+  floorNumber 2
+  corners [
+    2.6 -2.2
+    2.6 2.2
+    -2.6 2.2
+    -2.6 -2.2
+  ]
+  wallType "stone brick"
+}
+SimpleBuilding {
+  translation -16 -10.1 0
+  name "building1_4"
+  floorNumber 4
+  corners [
+    2.6 -2.2
+    2.6 2.2
+    -2.6 2.2
+    -2.6 -2.2
+  ]
+  wallType "old house"
+}
+SimpleBuilding {
+  translation -10 -9.6 0
+  name "building1_5"
+  corners [
+    2.6 -2.2
+    2.6 2.2
+    -2.6 2.2
+    -2.6 -2.2
+  ]
+  wallType "old house"
+}
+SimpleBuilding {
+  translation -4 -10 0
+  name "building1_6"
+  corners [
+    2.6 -2.2
+    2.6 2.2
+    -2.6 2.2
+    -2.6 -2.2
+  ]
+  wallType "stone wall"
+}
+SimpleBuilding {
+  translation 2 -9.5 0
+  name "building1_7"
+  floorNumber 4
+  corners [
+    2.6 -2.2
+    2.6 2.2
+    -2.6 2.2
+    -2.6 -2.2
+  ]
+  wallType "stone wall"
+}
+SimpleBuilding {
+  translation 8 -9.7 0
+  name "building1_8"
+  floorNumber 2
+  corners [
+    2.6 -2.2
+    2.6 2.2
+    -2.6 2.2
+    -2.6 -2.2
+  ]
+  wallType "stone brick"
+}
+SimpleBuilding {
+  translation 14 -9.6 0
+  name "building1_9"
+  floorNumber 4
+  corners [
+    2.6 -2.2
+    2.6 2.2
+    -2.6 2.2
+    -2.6 -2.2
+  ]
+  wallType "stone brick"
+}
+SimpleBuilding {
+  translation 20 -10.5 0
+  name "building1_10"
+  corners [
+    2.6 -2.2
+    2.6 2.2
+    -2.6 2.2
+    -2.6 -2.2
+  ]
+  wallType "stone brick"
+}
+SimpleBuilding {
+  translation 26 -10.3 0
+  name "building1_11"
+  corners [
+    2.6 -2.2
+    2.6 2.2
+    -2.6 2.2
+    -2.6 -2.2
+  ]
+  wallType "old house"
+}
+SimpleBuilding {
+  translation 32 -10.5 0
+  name "building1_12"
+  floorNumber 2
+  corners [
+    2.6 -2.2
+    2.6 2.2
+    -2.6 2.2
+    -2.6 -2.2
+  ]
+  wallType "old house"
+}
+SimpleBuilding {
+  translation 38 -10.1 0
+  name "building1_13"
+  corners [
+    2.6 -2.2
+    2.6 2.2
+    -2.6 2.2
+    -2.6 -2.2
+  ]
+  wallType "old house"
+}
+Cypress {
+  translation -36 5.6 0
+  name "cyp0a"
+  scale 0.6
+}
+Cypress {
+  translation -33 -5.6 0
+  name "cyp0b"
+  scale 0.6
+}
+Cypress {
+  translation -29 5.6 0
+  name "cyp1a"
+  scale 0.6
+}
+Cypress {
+  translation -26 -5.6 0
+  name "cyp1b"
+  scale 0.6
+}
+Cypress {
+  translation -22 5.6 0
+  name "cyp2a"
+  scale 0.6
+}
+Cypress {
+  translation -19 -5.6 0
+  name "cyp2b"
+  scale 0.6
+}
+Cypress {
+  translation -15 5.6 0
+  name "cyp3a"
+  scale 0.6
+}
+Cypress {
+  translation -12 -5.6 0
+  name "cyp3b"
+  scale 0.6
+}
+Cypress {
+  translation -8 5.6 0
+  name "cyp4a"
+  scale 0.6
+}
+Cypress {
+  translation -5 -5.6 0
+  name "cyp4b"
+  scale 0.6
+}
+Cypress {
+  translation -1 5.6 0
+  name "cyp5a"
+  scale 0.6
+}
+Cypress {
+  translation 2 -5.6 0
+  name "cyp5b"
+  scale 0.6
+}
+Cypress {
+  translation 6 5.6 0
+  name "cyp6a"
+  scale 0.6
+}
+Cypress {
+  translation 9 -5.6 0
+  name "cyp6b"
+  scale 0.6
+}
+Cypress {
+  translation 13 5.6 0
+  name "cyp7a"
+  scale 0.6
+}
+Cypress {
+  translation 16 -5.6 0
+  name "cyp7b"
+  scale 0.6
+}
+Cypress {
+  translation 20 5.6 0
+  name "cyp8a"
+  scale 0.6
+}
+Cypress {
+  translation 23 -5.6 0
+  name "cyp8b"
+  scale 0.6
+}
+Cypress {
+  translation 27 5.6 0
+  name "cyp9a"
+  scale 0.6
+}
+Cypress {
+  translation 30 -5.6 0
+  name "cyp9b"
+  scale 0.6
+}
+Cypress {
+  translation 34 5.6 0
+  name "cyp10a"
+  scale 0.6
+}
+Cypress {
+  translation 37 -5.6 0
+  name "cyp10b"
+  scale 0.6
+}
+Cypress {
+  translation 41 5.6 0
+  name "cyp11a"
+  scale 0.6
+}
+Cypress {
+  translation 44 -5.6 0
+  name "cyp11b"
+  scale 0.6
+}
+ToyotaPriusSimple {
+  translation -22 4.2 0.45
+  color 0.8 0.8 0.8
+  name "prius"
+}
+CitroenCZeroSimple {
+  translation 10 -4.2 0.45
+  name "citroen"
+}
+ToyotaPriusSimple {
+  translation 28 4.2 0.45
+  color 0.15 0.15 0.2
+  name "prius2"
+}

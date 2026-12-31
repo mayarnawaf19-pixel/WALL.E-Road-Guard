@@ -1,0 +1,2 @@
+time,type,confidence,source,lat,lon,image
+20:44:58,manhole,0.77,YOLO,31.950000604683265,35.90965430572585,manhole_1.png
